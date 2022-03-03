@@ -9,6 +9,8 @@
 Дизайн макет
 https://www.figma.com/file/k4n6tOiUGvWbd1dfDy1a20/Untitled?node-id=0%3A1
 
+Кликабельный прототип
+https://www.figma.com/proto/k4n6tOiUGvWbd1dfDy1a20/Untitled?node-id=30%3A113&scaling=scale-down&page-id=0%3A1&starting-point-node-id=30%3A113
 
 
 ## Устаревшая документация:
